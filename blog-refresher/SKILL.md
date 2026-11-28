@@ -3,7 +3,7 @@ name: blog-refresher
 description: 기존 블로그 글을 리프레시해 경쟁 글보다 상위에 노출되도록 개선한다. 6단계 콘텐츠 감사와 SERP 격차 분석 프레임워크. 기존 글을 업데이트·개선하거나, 순위가 떨어진 이유를 파악하거나, 순위를 회복하고 싶을 때 사용한다.
 metadata:
   version: 1.0.0
-  author: illyism (각색: Muse, Studio Forme / 실속템용)
+  author: "illyism (각색: Muse, Studio Forme / 실속템용)"
   source: https://github.com/Illyism/seo-skills
   adapted_from: seo/blog-refresher/SKILL.md (상류 커밋 03288048bf026296340ada686a3388c033588514)
 ---

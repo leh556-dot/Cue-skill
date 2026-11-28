@@ -3,7 +3,7 @@ name: seo-title-optimization
 description: SEO 페이지 제목, 타이틀 태그, H1 정렬, 대량 제목 개선을 다시 쓰고 감사한다. 제목·타이틀 태그·SERP 제목·메타 제목·SEO 제목·CTR·잘림을 언급하거나 여러 페이지의 제목 개선을 요청할 때 사용한다.
 metadata:
   version: 1.0.0
-  author: illyism (각색: Muse, Studio Forme / 실속템용)
+  author: "illyism (각색: Muse, Studio Forme / 실속템용)"
   source: https://github.com/Illyism/seo-skills
   adapted_from: seo/seo-title-optimization/SKILL.md (상류 커밋 77c0febc9b675a19661550151839a55166c01f39)
 ---
